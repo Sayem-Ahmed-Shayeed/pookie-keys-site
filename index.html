@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pookie Keys, a cute keyboard for English and বাংলা</title>
+  <meta name="description" content="Pookie Keys is a free Android keyboard with a Samsung-style look, English and Bangla typing, and playful key press effects. It has no internet permission.">
+  <meta name="theme-color" content="#FFF5F7">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grid-floor" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="brand" href="#">
+      <img src="assets/icon.png" alt="" width="36" height="36">
+      <span>Pookie Keys</span>
+    </a>
+    <a class="top-download" href="#download">Download</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Cute on every key.</h1>
+        <p class="lede">
+          A Samsung-style Android keyboard for English and বাংলা, with paw prints, hearts and colour
+          flashes under your fingers. It has no internet permission, so nothing you type leaves your phone.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/Sayem-Ahmed-Shayeed/pookie-keys-site/releases/latest/download/pookie-keys.apk">
+            Download for Android
+          </a>
+          <a class="button quiet" href="#install">How to install</a>
+        </div>
+        <p class="fineprint">Free. Android 5 or newer. Download the APK file directly, no app store needed.</p>
+      </div>
+
+      <figure class="demo" aria-label="Try the keyboard">
+        <div class="demo-screen">
+          <p class="typed" id="typed" aria-live="polite"><span class="placeholder">Tap the keys, or type on your own keyboard</span><span class="caret"></span></p>
+        </div>
+        <div class="effect-picker" role="radiogroup" aria-label="Key press effect">
+          <button role="radio" aria-checked="true" data-effect="paw">Paw prints</button>
+          <button role="radio" aria-checked="false" data-effect="heart">Hearts</button>
+          <button role="radio" aria-checked="false" data-effect="flash">Colour flash</button>
+          <button role="radio" aria-checked="false" data-effect="sparkle">Sparkles</button>
+        </div>
+        <div class="keyboard" id="keyboard">
+          <canvas class="fx" id="fx" aria-hidden="true"></canvas>
+        </div>
+      </figure>
+    </section>
+
+    <section class="bangla">
+      <h2>Two ways to type বাংলা.</h2>
+      <div class="bangla-grid">
+        <div>
+          <h3>Phonetic</h3>
+          <p>Type the sound in English letters and it turns into Bangla as you go, with Avro rules (অভ্র).</p>
+          <p class="phonetic" aria-label="ami tomake valobashi becomes আমি তোমাকে ভালোবাসি">
+            <span class="latin" id="latin"></span>
+            <span class="bengali" id="bengali"></span>
+          </p>
+        </div>
+        <div>
+          <h3>Probhat</h3>
+          <p>A full Bangla layout (প্রভাত), every letter on its own key, for people who type it the classic way.</p>
+          <p class="probhat" aria-hidden="true">
+            <span>স</span><span>ড</span><span>ত</span><span>গ</span><span>হ</span><span>জ</span><span>ক</span><span>ল</span>
+          </p>
+        </div>
+      </div>
+      <p class="aside">Slide your finger along the spacebar to switch between English and Bangla.</p>
+    </section>
+
+    <section class="private">
+      <h2>Your words stay on your phone.</h2>
+      <p>
+        Pookie Keys asks for no internet permission at all. It can't send what you type anywhere, not even
+        by mistake. Suggestions, your personal dictionary and clipboard history all live on the device.
+      </p>
+    </section>
+
+    <section class="install" id="install">
+      <h2 id="download">Install in a minute.</h2>
+      <ol>
+        <li>
+          <h3>Download the APK</h3>
+          <p><a href="https://github.com/Sayem-Ahmed-Shayeed/pookie-keys-site/releases/latest/download/pookie-keys.apk">pookie-keys.apk</a>, the latest version.</p>
+        </li>
+        <li>
+          <h3>Open it and allow the install</h3>
+          <p>Android asks once whether your browser may install apps. Allow it, then tap Install.</p>
+        </li>
+        <li>
+          <h3>Turn on Pookie Keys</h3>
+          <p>Open the app and follow its setup. It switches your keyboard to Pookie Keys in two taps.</p>
+        </li>
+      </ol>
+      <a class="button primary" href="https://github.com/Sayem-Ahmed-Shayeed/pookie-keys-site/releases/latest/download/pookie-keys.apk">
+        Download for Android
+      </a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>
+      Pookie Keys is free software under the GNU GPL v3. Get the
+      <a href="https://github.com/Sayem-Ahmed-Shayeed/pookie-keys-site/releases/latest/download/pookie-keys-source.zip">source code</a>
+      of the latest version, or see <a href="https://github.com/Sayem-Ahmed-Shayeed/pookie-keys-site/releases">all releases</a>.
+    </p>
+    <p>
+      Built on <a href="https://github.com/HeliBorg/HeliBoard">HeliBoard</a> and the open keyboards before it.
+      Not affiliated with Samsung.
+    </p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
