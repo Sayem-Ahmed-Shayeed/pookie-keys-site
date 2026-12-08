@@ -81,15 +81,17 @@ document.addEventListener("keydown", (e) => {
   press(k);
 });
 
-document.querySelectorAll(".effect-picker button").forEach((btn) => {
+document.querySelectorAll(".effects button").forEach((btn) => {
   btn.addEventListener("click", () => {
     effect = btn.dataset.effect;
-    document.querySelectorAll(".effect-picker button")
+    document.querySelectorAll(".effects button")
       .forEach((b) => b.setAttribute("aria-checked", String(b === btn)));
     const demo = keys.get("h") ?? keys.get("space");
     play(demo);
   });
 });
+
+render();
 
 /* ---------- effects, drawn on a canvas over the keys ---------- */
 
