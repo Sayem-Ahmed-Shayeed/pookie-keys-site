@@ -4,7 +4,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 
 /* ---------- phonetic Bangla, typed out once it scrolls into view ---------- */
 
-const WORDS = [["ami", "আমি"], ["tomake", "তোমাকে"], ["valobashi", "ভালোবাসি"]];
+const WORDS = [["ami", "আমি"], ["tOmake", "তোমাকে"], ["valObasi", "ভালোবাসি"]];
 const latin = document.getElementById("latin");
 const bengali = document.getElementById("bengali");
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
