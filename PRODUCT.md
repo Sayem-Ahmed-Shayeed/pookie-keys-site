@@ -31,6 +31,7 @@ One app replaces three: Bangla typing that makes Ridmik unnecessary, the Samsung
 
 - Bangla: Avro-style phonetic and the Probhat layout. Slide along the spacebar to switch between English and Bangla.
 - Samsung One UI style keyboard, toolbar and settings, light and dark.
+- Music as you type: Kalimba, Handpan and Harmonium play a melody over chords, Tabla plays teental.
 - Key press effects: paw print footprint, colour flash, whip, finger heart and more, plus keyboard effects, motions, colour sets and custom colours.
 - No internet permission (checked in the release APK).
 - Free. Android 5 or newer. Installed from the APK, not an app store.
@@ -42,7 +43,9 @@ One app replaces three: Bangla typing that makes Ridmik unnecessary, the Samsung
 - Name: Pookie Keys. Icon: a white keycap with a face and a heart on pink (#F2A5B5), at `assets/icon.png`.
 - Voice: to the point. Visitors don't read paragraphs. Short claims, no filler.
 - Site copy is in English. Bangla appears only as examples.
-- The user requires a minimal design with no AI-slop decoration, and chose Playfair Display for headings with Karla for body text.
+- The user requires a design with no AI-slop decoration (no glows, gradients or decorative shadows). On 2026-12-09 they chose a vintage retro look from a habit-tracker app reference: rounded colour tiles on warm paper, set entirely in a monospace font (IBM Plex Mono), with no ASCII block-letter title. Every tile states its fact in plain words a first-time visitor understands, no decorative big numbers.
+- Mobile first: most visitors open the site on a phone.
+- Don't show the signing key's SHA-256 on the page (user, 2026-12-09).
 - No footer.
 
 ## Evidence on Hand
