@@ -53,7 +53,7 @@ One app replaces three: Bangla typing that makes Ridmik unnecessary, the Samsung
 
 ## Product Principles
 
-- Lead with the swap: one app instead of Ridmik, Samsung Keyboard, Keys Cafe and Theme Park.
+- Lead with the tagline "The keyboard that feels alive." (user, 2026-12-09), then the swap: one app instead of Ridmik, Samsung Keyboard, Keys Cafe and Theme Park.
 - Show, don't describe. Real recordings of the app beat any sentence.
 - One action per screen: Download.
 - Only claims the app can back up.
