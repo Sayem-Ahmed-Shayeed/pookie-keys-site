@@ -3,117 +3,110 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Pookie Keys, the keyboard that feels alive</title>
-  <meta name="description" content="Pookie Keys, the keyboard that feels alive: Bangla typing, the One UI look, cute key effects and music as you type. Typing stays on your phone.">
-  <meta name="theme-color" content="#eee2cc">
+  <title>Pookie Keys | English and Bangla keyboard for Android</title>
+  <meta name="description" content="Type in English and Bangla with Pookie Keys. Add your own keyboard background, sounds and key effects.">
+  <meta name="theme-color" content="#fcfaf8">
   <link rel="icon" href="assets/favicon.png">
   <link rel="preload" href="assets/fonts/ibm-plex-mono-700-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@600&display=swap&text=%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%A4%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%95%E0%A7%87%20%E0%A6%AD%E0%A6%BE%E0%A6%B2%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@600&display=swap&text=%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%A4%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%95%E0%A7%87%20%E0%A6%AD%E0%A6%BE%E0%A6%B2%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BF" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 18.5V6l10-2.5v12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18.5" r="2.8" fill="currentColor"/><circle cx="16.5" cy="15.5" r="2.8" fill="currentColor"/></symbol>
-    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
-    <symbol id="i-paw" viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5" ry="4.2" fill="currentColor"/><ellipse cx="5.6" cy="10.6" rx="2" ry="2.5" fill="currentColor"/><ellipse cx="9.4" cy="6.6" rx="2" ry="2.6" fill="currentColor"/><ellipse cx="14.6" cy="6.6" rx="2" ry="2.6" fill="currentColor"/><ellipse cx="18.4" cy="10.6" rx="2" ry="2.5" fill="currentColor"/></symbol>
-    <symbol id="i-keys" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6.5 10h1m3 0h1m3 0h1m3 0h.01M8 15h8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
-      </svg>
-
   <div class="page">
-    <section class="hero">
-      <header class="top">
-        <img src="assets/icon.png" alt="" width="40" height="40">
-        <span class="name">Pookie Keys</span>
-      </header>
-
-      <h1>The keyboard that feels alive.</h1>
-      <p class="lede"><span lang="bn">বাংলা</span>, the One&nbsp;UI look, key effects, and a tune as you type.</p>
-
-      <a class="download" id="download" href="https://github.com/Sayem-Ahmed-Shayeed/pookie-keys-site/releases/latest/download/pookie-keys.apk">
-        <svg aria-hidden="true"><use href="#i-down"/></svg>
-        <span>Download for Android</span>
+    <header class="site-header">
+      <a class="brand" href="./">
+        <img src="assets/icon.png" alt="" width="36" height="36">
+        Pookie Keys
       </a>
-      <p class="fine">Free · 10.3&nbsp;MB · Android&nbsp;5+ · <a href="https://github.com/Sayem-Ahmed-Shayeed/pookie-keys-site/releases/tag/v4.3.9">4.3.9 release notes</a></p>
+      <nav aria-label="Page sections">
+        <a href="#release-notes">What’s new</a>
+        <a href="#install">Install</a>
+      </nav>
+    </header>
 
-    </section>
-
-    <section class="tiles" aria-label="What it does">
-      <article class="tile navy wide">
-        <div class="tile-head">
-          <h2>Bangla, like Ridmik</h2>
-          <svg class="glyph" aria-hidden="true"><use href="#i-keys"/></svg>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">The keyboard that feels alive.</h1>
+          <p class="lede">Type in English and choose Avro or Probhat for Bangla. Make it yours with photos, sounds and key effects.</p>
+          <a class="download" id="download" href="https://github.com/Sayem-Ahmed-Shayeed/pookie-keys-site/releases/latest/download/pookie-keys.apk">
+            Download for Android
+          </a>
+          <p class="download-meta">Free. Android 5 or later. 10.3 MB.</p>
         </div>
-        <p class="phonetic" aria-label="Typing ami tOmake valObasi gives আমি তোমাকে ভালোবাসি">
-          <span class="latin" aria-hidden="true"><span id="latin"></span><i class="caret"></i></span>
-          <span class="bengali" lang="bn" aria-hidden="true" id="bengali"></span>
-        </p>
-        <p class="text">Avro or Probhat. Slide the space bar to switch.</p>
-      </article>
 
-      <article class="tile orange wide music">
-        <div class="tile-head">
-          <h2>Typing plays a tune</h2>
-          <svg class="glyph" aria-hidden="true"><use href="#i-note"/></svg>
+        <figure class="typing-example">
+          <figcaption>Avro phonetic</figcaption>
+          <p class="phonetic" aria-label="Typing ami tOmake valObasi gives আমি তোমাকে ভালোবাসি">
+            <span id="latin" aria-hidden="true">ami tOmake valObasi</span>
+            <span id="bengali" lang="bn" aria-hidden="true">আমি তোমাকে ভালোবাসি</span>
+          </p>
+          <div class="melody-example">
+            <p>Kalimba notes as you type</p>
+            <svg class="melody" id="melody" viewBox="0 0 380 124" role="img" aria-label="One kalimba note for each letter of ami tomake bhalobashi"></svg>
+          </div>
+        </figure>
+      </section>
+
+      <section class="release section" id="release-notes" aria-labelledby="release-title">
+        <div class="section-heading">
+          <h2 id="release-title">What’s new</h2>
+          <p class="release-version">Version 4.3.9</p>
+          <p class="release-date"><time datetime="2026-12-23">23 December 2026</time></p>
         </div>
-        <svg class="melody" id="melody" viewBox="0 0 380 124" role="img" aria-label="The kalimba notes for ami tomake bhalobashi, one per letter."></svg>
-        <p class="caption">Piano, guitar, flute or kalimba.</p>
-      </article>
-
-      <article class="tile sage">
-        <div class="tile-head">
-          <h2>Private</h2>
-          <svg class="glyph" aria-hidden="true"><use href="#i-lock"/></svg>
+        <div class="release-details">
+          <div class="release-group">
+            <h3>Make it yours</h3>
+            <ul>
+              <li><strong>Backgrounds.</strong> Choose from 14 gradients or add a photo. Move, zoom, blur or adjust it while typing on the live keyboard, and let it show through the keys. Photos stay saved.</li>
+              <li><strong>Dark theme.</strong> Switch between light and dark directly from the main settings page.</li>
+              <li><strong>New sounds.</strong> Try piano, acoustic or electric guitar, flute, marimba and water drop, or quieter laptop, desk tap and pencil sounds.</li>
+              <li><strong>Effects and sound.</strong> Turn them on or off independently. Effects can use one colour or a multicolour preset.</li>
+            </ul>
+          </div>
+          <div class="release-group">
+            <h3>Everyday typing</h3>
+            <ul>
+              <li><strong>Emoji.</strong> Search in English and Bangla. The emoji button stays in the toolbar while suggestions are visible.</li>
+              <li><strong>Cut, copy and paste.</strong> Hold X to cut or C to copy the selected text. With no selection, they use all the text in the field. Hold V to paste.</li>
+              <li><strong>Clipboard history.</strong> Set how many items to save and how long to keep them.</li>
+              <li><strong>Keyboard size.</strong> Adjust the sliders and try typing on the resized keyboard as you go.</li>
+            </ul>
+          </div>
+          <div class="release-group">
+            <h3>Updates and fixes</h3>
+            <ul>
+              <li><strong>In-app updates.</strong> Get a notification when a version is available, download it from the app and confirm the install through Android.</li>
+              <li><strong>Updated settings.</strong> Search, language, colour and icon screens have a refreshed layout.</li>
+              <li><strong>Fixes.</strong> Addressed an issue that could close the app on first launch and another that could close the clipboard panel unexpectedly. The APK is smaller.</li>
+            </ul>
+          </div>
+          <a class="text-link" href="https://github.com/Sayem-Ahmed-Shayeed/pookie-keys-site/releases/tag/v4.3.9">Release files on GitHub</a>
         </div>
-        <p class="text">Goes online only for updates. Typing stays on your phone.</p>
-      </article>
+      </section>
 
-      <article class="tile mustard">
-        <div class="tile-head">
-          <h2>Key effects</h2>
-          <svg class="glyph" aria-hidden="true"><use href="#i-paw"/></svg>
+      <section class="section" id="install" aria-labelledby="install-title">
+        <div class="section-heading">
+          <h2 id="install-title">Install</h2>
         </div>
-        <p class="text">Paws, hearts, colour flashes.</p>
-      </article>
-
-      <article class="tile navy wide">
-        <h2>Your photo behind the keys</h2>
-        <p class="text">Or one of 14 gradients. Try it while you type.</p>
-      </article>
-
-      <article class="tile peach wide">
-        <h2>One UI look</h2>
-        <p class="text">On any Android, light or dark.</p>
-      </article>
-    </section>
-
-    <section class="install" aria-labelledby="install-title">
-      <h2 id="install-title">Install</h2>
-      <ol class="steps">
-        <li><span class="num" aria-hidden="true">1</span>
-          <p>Download. If Chrome warns, tap <b>Download anyway</b>.</p></li>
-        <li><span class="num" aria-hidden="true">2</span>
-          <p>Open the file and allow the install.</p></li>
-        <li><span class="num" aria-hidden="true">3</span>
-          <p>Open Pookie Keys and turn it on.</p></li>
-      </ol>
-      <details class="more">
-        <summary>Blocked?</summary>
-        <p>Samsung: turn off <b>Auto Blocker</b> in Settings › Security and privacy, install, then turn it back on.</p>
-        <p>Play Protect: tap <b>Scan app</b>.</p>
-      </details>
-    </section>
-
-    <a class="download last" href="https://github.com/Sayem-Ahmed-Shayeed/pookie-keys-site/releases/latest/download/pookie-keys.apk">
-      <svg aria-hidden="true"><use href="#i-down"/></svg>
-      <span>Download for Android</span>
-    </a>
+        <div class="install-details">
+          <ol class="steps">
+            <li>Download and open the APK on your Android phone.</li>
+            <li>Follow Android’s prompts to install Pookie Keys.</li>
+            <li>Open Pookie Keys and follow the setup to enable and select it.</li>
+          </ol>
+          <details class="install-help">
+            <summary>What if Android blocks the install?</summary>
+            <p>If Android asks for permission to install the APK, follow the prompt for the browser or file manager that opened it. Then return to the installer.</p>
+          </details>
+          <p class="privacy">What you type stays on your phone. Pookie Keys uses the internet to check for and download updates.</p>
+        </div>
+      </section>
+    </main>
   </div>
-
-  <script src="main.js"></script>
-  <!-- Vercel Web Analytics: page views only, no cookies -->
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </body>

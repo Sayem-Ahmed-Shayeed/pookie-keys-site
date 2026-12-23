@@ -45,7 +45,7 @@ One app replaces three: Bangla typing that makes Ridmik unnecessary, the Samsung
 - Name: Pookie Keys. Icon: a white keycap with a face and a heart on pink (#F2A5B5), at `assets/icon.png`.
 - Voice: to the point. Visitors don't read paragraphs. Short claims, no filler.
 - Site copy is in English. Bangla appears only as examples.
-- The user requires a design with no AI-slop decoration (no glows, gradients or decorative shadows). On 2026-12-09 they chose a vintage retro look from a habit-tracker app reference: rounded colour tiles on warm paper, set entirely in a monospace font (IBM Plex Mono), with no ASCII block-letter title. Every tile states its fact in plain words a first-time visitor understands, no decorative big numbers.
+- Minimal visual design with IBM Plex Mono, warm paper and restrained pink accents. Use clear language and leave out decorative glows, gradients, shadows and oversized numbers.
 - Mobile first: most visitors open the site on a phone.
 - Don't show the signing key's SHA-256 on the page (user, 2026-12-09).
 - No footer.

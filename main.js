@@ -18,17 +18,14 @@ async function typePhonetic() {
     bengali.textContent = WORDS.map((w) => w[1]).join(" ");
     return;
   }
-  for (;;) {
-    latin.textContent = "";
-    bengali.textContent = "";
-    for (const [i, [roman, bangla]] of WORDS.entries()) {
-      if (i > 0) { latin.textContent += " "; bengali.textContent += " "; }
-      for (const ch of roman) { latin.textContent += ch; await wait(110); }
-      await wait(160);
-      bengali.textContent += bangla;
-      await wait(280);
-    }
-    await wait(2600);
+  latin.textContent = "";
+  bengali.textContent = "";
+  for (const [i, [roman, bangla]] of WORDS.entries()) {
+    if (i > 0) { latin.textContent += " "; bengali.textContent += " "; }
+    for (const ch of roman) { latin.textContent += ch; await wait(110); }
+    await wait(160);
+    bengali.textContent += bangla;
+    await wait(280);
   }
 }
 once(document.querySelector(".phonetic"), 0.4, typePhonetic);
