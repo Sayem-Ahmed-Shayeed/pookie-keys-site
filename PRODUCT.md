@@ -42,7 +42,7 @@ One app replaces three: Bangla typing that makes Ridmik unnecessary, the Samsung
 
 ## Brand Commitments
 
-- Name: Pookie Keys. Icon: a white keycap with a face and a heart on pink (#F2A5B5), at `assets/icon.png`.
+- Name: Pookie Keys. Icon: a plum lowercase p with a keyboard cutout on pink (#F2A5B5), at `assets/icon.png`.
 - Voice: to the point. Visitors don't read paragraphs. Short claims, no filler.
 - Site copy is in English. Bangla appears only as examples.
 - Minimal visual design with IBM Plex Mono, warm paper and restrained pink accents. Use clear language and leave out decorative glows, gradients, shadows and oversized numbers.
