@@ -25,15 +25,17 @@ The page exists to get the APK downloaded. Success is a tap on Download and an i
 
 ## Positioning
 
-One app replaces three: Bangla typing that makes Ridmik unnecessary, the Samsung Keyboard look on any phone, and key press effects with your own colours that would otherwise need Keys Cafe and Theme Park on a Samsung phone. It has no internet permission.
+One app replaces three: Bangla typing that makes Ridmik unnecessary, the Samsung Keyboard look on any phone, and key press effects with your own colours that would otherwise need Keys Cafe and Theme Park on a Samsung phone. It goes online only to check for and download its own updates.
 
 ## Capabilities and Constraints
 
 - Bangla: Avro-style phonetic and the Probhat layout. Slide along the spacebar to switch between English and Bangla.
 - Samsung One UI style keyboard, toolbar and settings, light and dark.
-- Music as you type: Kalimba, Handpan and Harmonium play a melody over chords, Tabla plays teental.
+- Music as you type: piano, acoustic and electric guitar, flute, marimba, kalimba and handpan play a melody. Quiet key sounds for the office.
+- Backgrounds: 14 gradients or your own photos, which stay saved in the keyboard, tried on the open keyboard.
+- Clipboard that keeps every copied item, with limits the user sets. Hold X or C to cut or copy everything typed.
 - Key press effects: paw print footprint, colour flash, whip, finger heart and more, plus keyboard effects, motions, colour sets and custom colours.
-- No internet permission (checked in the release APK).
+- Goes online only for its own updates (from the version with the in-app updater on, 4.3.8 and older have no internet permission).
 - Free. Android 5 or newer. Installed from the APK, not an app store.
 - Releases live on the site repo with two assets, `pookie-keys.apk` and `pookie-keys-source.zip` (GPL-3.0 source), linked through `releases/latest/download/`.
 - Every claim on the page must be true of the shipped app.

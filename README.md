@@ -1,6 +1,6 @@
 # Pookie Keys website
 
-The download page for Pookie Keys, a cute offline Android keyboard for English and Bangla.
+The download page for Pookie Keys, a cute Android keyboard for English and Bangla.
 It is a static site served by GitHub Pages from this repository.
 
 Each version of the app is published as a release here with two files:
