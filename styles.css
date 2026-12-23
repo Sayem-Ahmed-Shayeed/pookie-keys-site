@@ -76,6 +76,7 @@ h1 {
 .download:hover { background: #a6461a; }
 .download:active { transform: scale(0.98); }
 .fine { margin-top: 0.625rem; text-align: center; color: var(--soft); font-size: 0.875rem; text-wrap: balance; }
+.fine a { color: inherit; }
 
 
 /* ---------- tiles ---------- */
