@@ -125,7 +125,6 @@ h1 {
 .release-group ul { margin-top: 0.625rem; }
 .release-group li + li, .steps li + li { margin-top: 0.5rem; }
 .release-group li::marker, .steps li::marker { color: var(--accent); }
-.text-link { display: inline-block; margin-top: 1.25rem; color: var(--accent); text-underline-offset: 0.2em; }
 .install-help { margin-top: 1rem; }
 .install-help summary { width: fit-content; color: var(--accent); cursor: pointer; }
 .install-help p { margin-top: 0.5rem; color: var(--muted); }
